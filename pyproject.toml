@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multi-agent-merge-orchestrator"
+version = "0.1.0"
+description = "Conflict-free merge coordinator for parallel worktrees with file ownership enforcement"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Nick Krzemienski"}]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+merge-orchestrator = "multi_agent_merge_orchestrator.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
