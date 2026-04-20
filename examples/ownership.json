@@ -1,0 +1,26 @@
+{
+  "agent-auth-api": [
+    "src/api/auth/**",
+    "src/models/user.py",
+    "src/models/session.py"
+  ],
+  "agent-media-api": [
+    "src/api/media/**",
+    "src/models/media.py"
+  ],
+  "agent-ios": [
+    "Sources/**/*.swift",
+    "ios/Package.swift"
+  ],
+  "agent-web": [
+    "src/web/**/*.tsx",
+    "src/web/**/*.ts"
+  ],
+  "agent-integrator": [
+    "package.json",
+    "src/types/index.ts",
+    "src/routes/index.ts",
+    "tsconfig.json",
+    ".github/workflows/**"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "agent-auth-api": {
+    "adds": ["bcrypt@^5.1.0", "jsonwebtoken@^9.0.2"],
+    "dev": []
+  },
+  "agent-media-api": {
+    "adds": ["sharp@^0.33.0", "multer@^1.4.5"],
+    "dev": []
+  },
+  "agent-web": {
+    "adds": ["react-hook-form@^7.49.0"],
+    "dev": ["@types/react@^18.2.0"]
+  },
+  "agent-ios": {
+    "adds": [],
+    "dev": []
+  },
+  "agent-integrator": {
+    "policy": "merge-upward",
+    "conflict_resolution": {
+      "duplicate_package": "highest-version-wins",
+      "incompatible_major": "fail-loudly"
+    }
+  }
+}
